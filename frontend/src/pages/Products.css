@@ -1,0 +1,236 @@
+.products-page {
+  padding: 36px 28px 64px;
+  text-align: left;
+}
+
+.products-header {
+  margin-bottom: 28px;
+}
+
+.products-header h1 {
+  margin: 0 0 8px;
+  font-size: 2.4rem;
+  line-height: 1.2;
+}
+
+.products-header p {
+  margin: 0;
+  color: var(--text);
+}
+
+.products-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+}
+
+.control-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 180px;
+}
+
+.search-field {
+  flex: 2 1 260px;
+}
+
+.control-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.control-field input,
+.control-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.control-field input::placeholder {
+  color: var(--text);
+  opacity: 0.7;
+}
+
+.control-field input:focus-visible,
+.control-field select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.products-count {
+  margin: 20px 0 18px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.product-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.product-placeholder-icon {
+  width: 48px;
+  height: 48px;
+  color: #4b3b66;
+  opacity: 0.7;
+}
+
+.product-category-tag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #3b2d52;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 20px 20px;
+}
+
+.product-category {
+  margin-bottom: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.product-info h2 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  color: var(--text-h);
+}
+
+.product-price {
+  margin: 0 0 18px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.product-button {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 9px 16px;
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.product-button:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.products-page a:focus-visible,
+.products-empty button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.products-empty {
+  padding: 56px 24px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  text-align: center;
+}
+
+.products-empty h2 {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+}
+
+.products-empty p {
+  margin: 0 0 20px;
+  color: var(--text);
+}
+
+.products-empty button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.products-empty button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 1024px) {
+  .products-page {
+    padding: 28px 20px 48px;
+  }
+
+  .products-header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .products-controls {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .control-field,
+  .search-field {
+    flex-basis: 100%;
+  }
+}
